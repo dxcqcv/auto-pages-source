@@ -1,0 +1,15 @@
+/*share css*/
+.paf-share { color: black;position: fixed; top: 0px; left: 0px; width: 100%; height: 100%; z-index: 9999; display: -webkit-box; -webkit-box-orient: horizontal; -webkit-box-pack: center; -webkit-box-align: center; background: rgba(0, 0, 0, 0.4); }
+.paf-share-box { width: 100%; -webkit-background-clip: padding-box; background-clip: padding-box; pointer-events: auto; background-color: #fff; position: fixed;bottom: 0; font-size: 16px; }
+.paf-share-header {padding: 2px 0; height: 40px; line-height: 40px; text-align: center; position: relative; }
+.paf-close { width: 100%; font-size: 16px;line-height: 45px;font-family: "Helvetica Neue", "\9ED1\4F53", SimHei, sans-serif;color: #333333; text-shadow: 0 1px 0 #fff; -webkit-appearance: none; padding: 0; cursor: pointer; background: 0 0; border-top: 1px solid #DDDDDD;  }
+.paf-share-body { padding: 15px;font-size: 14px; }
+.paf-share-footer { height: 105px; border-top: 1px solid #DDDDDD; }
+.paf-share-icon { width: 50%; margin: -65px auto; border-radius: 50%; margin-bottom: 25px; }
+.paf-share-title { position: relative; height: 20px; line-height: 44px; left: 10px; color: #007ACE; }
+.paf-share-list { position: relative; width: 100%; list-style: none; }
+.paf-share-list li { float: left; text-align: center; width: 25%; font-size: 10px;}
+.paf-share-list li img { height: 40px; margin: 0 auto 5px; }
+.paf-qrcode { position: fixed; left: 0; top: 0; width: 100%; height: 100%; background-color: rgba(0, 0, 0, .4); padding: 20% 0; display: none; }
+.paf-qrcode-content { position: relative; padding: 0 10%; padding-top: 10%; background-color: #fff; }
+.paf-qrcode-desc { background-color: #fff; padding: 5% 10%; }

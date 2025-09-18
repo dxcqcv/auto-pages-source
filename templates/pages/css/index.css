@@ -1,0 +1,227 @@
+
+/* reset */
+body,
+div,
+dl,
+dt,
+dd,
+ul,
+ol,
+li,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+pre,
+code,
+form,
+fieldset,
+legend,
+input,
+textarea,
+p,
+blockquote,
+th,
+td,
+hr,
+button,
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: "Helvetica Neue", "\9ED1\4F53", SimHei, sans-serif;
+  font-size: 32px;
+  word-wrap: break-word;
+  -webkit-user-select: none;
+  -webkit-text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+  outline: 0;
+}
+li {
+  list-style: none;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-size: 100%;
+  font-weight: 400;
+}
+table {
+  border-collapse: collapse;
+  border-spacing: 0;
+}
+input {
+  border: 0;
+  background-color: transparent;
+  outline: 0;
+}
+img {
+  max-width: 100%;
+  height: auto;
+  border: 0;
+  vertical-align: top;
+}
+button {
+  border: 0;
+  outline: none;
+}
+html {
+  box-sizing: border-box;
+}
+* {
+  box-sizing: inherit;
+}
+*::before,
+*::after {
+  box-sizing: inherit;
+}
+/* reset */
+
+.shareBox {
+  text-align: left;
+  padding: 0 15px;
+}
+.aListBox {
+  max-height: 400px;
+  overflow-y: auto;
+  margin: 0 0 15px 0;
+  padding: 0;
+}
+.packupBox,
+.controlBox {
+  position: fixed;
+  width: 100%;
+}
+.controlWrapper {
+  display: flex;
+  align-items: left;
+}
+.controlExtend {
+  display: flex;
+  align-items: center;
+}
+.controlLi {
+  text-align: left;
+  padding: 15px;
+  position: relative;
+}
+.boxRight{
+  right: 0;
+}
+.boxLeft{
+  left: 0;
+}
+.boxBottom{
+  bottom: 0;
+}
+.boxTop{
+  top: 0;
+}
+.inner {
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+}
+.controlBoxTitle,
+.addButton {
+  padding: 15px 0;
+}
+.image-file {
+  width: auto;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  opacity: 0;
+}
+.shareButton, 
+div.titleName, 
+div.projectName {
+  width: 134px;
+}
+div.titleName {
+  margin-bottom: 0;
+}
+div.titleName > .mu-text-field-content {
+  padding-bottom: 0!important;
+}
+.switchButton {
+  padding-right: 30px;
+}
+.btn-response {
+  width: 100%;
+}
+.wrapper {
+  position: relative;
+  text-align: left;
+}
+a {
+  position: absolute;
+  display: block;
+}
+.aColor{
+  box-shadow: inset 0 0 20px red;
+}
+.aColorGreen {
+  box-shadow: inset 0 0 20px green;
+}
+.aColorBlue{
+  box-shadow: inset 0 0 20px blue;
+  cursor:nwse-resize;
+}
+.resizingMouse {
+  cursor:nwse-resize;
+}
+.aMark {
+  position: absolute;
+  top:50%; left:50%;
+  transform:translate(-50%,-50%);
+  color: white;
+  background: red;
+  padding:10px;
+  border: 1px solid red;
+  border-radius: 50%;
+}
+.imgPieces {
+  display: block;
+}
+.aColor > .resizeNode {
+  position: absolute;
+  width: 1rem; height: 1rem;
+  display: inline-block;
+  background-color: red;
+}
+.aBg {
+  background: rgba(0,0,0,.5);
+  word-break: break-all;
+}
+.aBg:after {
+  content: "[埋点：" attr(data-event) "]";
+  position: absolute;
+  left: 10px; bottom: 10px;
+  color: white;
+}
+
+.aBg:before{
+  content: "[链接：" attr(href) "]";
+  position: absolute;
+  left: 10px; top: 10px;
+  color: white;
+}

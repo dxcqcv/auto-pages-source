@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>壹钱包</title>
+  <meta name="description" content="" />
+  <meta name="format-detection" content="telephone=no">
+  <meta name="format-detection" content="email=no" />
+  <link rel="stylesheet" type="text/css" href="css/index.css">
+  <link rel="stylesheet" type="text/css" href="css/share.css">
+</head>
+
+<body>
+<div class="yiqianbao-page-content">
+	<div id="app"></div>
+</div>
+<script>
+  var el = document.querySelector("#shareBox")
+  var oldShareValue = el.getAttribute("data-shareurl")
+  if(oldShareValue === "default" ) el.setAttribute("data-shareurl",location.pathname)
+</script>
+<script type="text/javascript" src="js/zepto.min.js"></script>
+<script type="text/javascript" src="js/until.js"></script>
+<script type="text/javascript" src="js/share.js"></script>
+<script type="text/javascript" src="js/shareApp.js"></script>
+<script type="text/javascript" src="https://d.1qianbao.com/uba/webCollection_auto.js?v=201711091520"></script>
+<script id="appshare00">
+  var native = window.YiQianBao;
+  var encryptString = '', deviceInfo = '';
+
+  nativeInject(
+    function sucCallback() {
+      callNativeHeader();
+    },
+    function failCallback() {
+      console.log('H5调用壹钱包App头部加载失败，请确认Native是否注入成功！');
+    }
+  );
+  function nativeInject(sucCallback, failCallback) {
+    var t = 0,
+      timeout = 1000 * 30,
+      intervalId = setInterval(function () {
+        if (typeof window.YiQianBao !== 'undefined') {
+          typeof sucCallback !== 'undefined' && sucCallback();
+          window.clearInterval(intervalId);
+        } else if (t >= timeout) {
+          typeof failCallback !== 'undefined' && failCallback();
+          window.clearInterval(intervalId);
+        } else {
+          t += 100;
+        }
+      }, 100);
+  }
+  window.onClickCallBackEval = function (id) {
+    universalJSShare(id);
+  }
+</script>
+<script id="appshare001">
+  function callNativeHeader() {
+    var configJson = {
+      title: {
+        value: document.title,
+        type: 'TitleNormal'
+      },
+      right: [{
+        type: "OnlyImage",
+        imageURL: "https://test2-d2.stg.1qianbao.com/activity/h5/StarbucksMGM/app/images/btn.png",
+        onClickCallBackEval: 'onClickCallBackEval("default")'
+      }]
+    };
+    window.YiQianBao.UniversalJSFunction('getNavigationConfig', JSON.stringify(configJson));
+  }
+</script>
+
+</body>
+
+
+</html>
